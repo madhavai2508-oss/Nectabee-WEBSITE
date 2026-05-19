@@ -1,0 +1,19 @@
+Handle,Title,Body (HTML),Vendor,Type,Tags,Published,Option1 Name,Option1 Value,Variant SKU,Variant Grams,Variant Inventory Tracker,Variant Inventory Qty,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Compare At Price,Variant Requires Shipping,Variant Taxable,Gift Card,Status
+tulsi-honey,NectaBee Tulsi Honey,Raw single-origin Tulsi honey from producer-managed apiaries.,NectaBee,Honey,"honey,tulsi,organic,raw",true,Size,250g,TULSI-250,250,shopify,100,deny,manual,280.00,350.00,true,true,false,active
+tulsi-honey,,,,,,,Size,500g,TULSI-500,500,shopify,100,deny,manual,499.00,650.00,true,true,false,
+tulsi-honey,,,,,,,Size,1 kg,TULSI-1KG,1000,shopify,100,deny,manual,899.00,1200.00,true,true,false,
+acacia-honey,NectaBee Acacia Honey,Light and delicate Acacia honey from pristine acacia groves.,NectaBee,Honey,"honey,acacia,organic,raw",true,Size,250g,ACACIA-250,250,shopify,100,deny,manual,320.00,400.00,true,true,false,active
+acacia-honey,,,,,,,Size,500g,ACACIA-500,500,shopify,100,deny,manual,569.00,740.00,true,true,false,
+acacia-honey,,,,,,,Size,1 kg,ACACIA-1KG,1000,shopify,100,deny,manual,1049.00,1400.00,true,true,false,
+vitex-honey,NectaBee Vitex Honey,Rare Vitex honey from wild forest apiaries with complex herbal undertones.,NectaBee,Honey,"honey,vitex,organic,raw,premium",true,Size,250g,VITEX-250,250,shopify,100,deny,manual,350.00,440.00,true,true,false,active
+vitex-honey,,,,,,,Size,500g,VITEX-500,500,shopify,100,deny,manual,629.00,820.00,true,true,false,
+mustard-honey,NectaBee Mustard Honey,Naturally crystallised Mustard honey harvested from mustard fields of Rajasthan.,NectaBee,Honey,"honey,mustard,organic,raw",true,Size,250g,MUSTARD-250,250,shopify,100,deny,manual,240.00,300.00,true,true,false,active
+mustard-honey,,,,,,,Size,500g,MUSTARD-500,500,shopify,100,deny,manual,429.00,560.00,true,true,false,
+mustard-honey,,,,,,,Size,1 kg,MUSTARD-1KG,1000,shopify,100,deny,manual,779.00,1050.00,true,true,false,
+coriander-honey,NectaBee Coriander Honey,Distinctly aromatic Coriander honey with warm spiced notes.,NectaBee,Honey,"honey,coriander,organic,raw",true,Size,250g,CORIANDER-250,250,shopify,100,deny,manual,290.00,360.00,true,true,false,active
+coriander-honey,,,,,,,Size,500g,CORIANDER-500,500,shopify,100,deny,manual,519.00,670.00,true,true,false,
+ajwain-honey,NectaBee Ajwain Honey,Bold and warming Ajwain honey with distinct carom-spice character.,NectaBee,Honey,"honey,ajwain,organic,raw",true,Size,250g,AJWAIN-250,250,shopify,100,deny,manual,310.00,390.00,true,true,false,active
+ajwain-honey,,,,,,,Size,500g,AJWAIN-500,500,shopify,100,deny,manual,549.00,720.00,true,true,false,
+multiflora-honey,NectaBee Multiflora Honey,A beautifully balanced blend of multiple wildflower nectars.,NectaBee,Honey,"honey,multiflora,wildflower,organic,raw",true,Size,250g,MULTI-250,250,shopify,100,deny,manual,260.00,320.00,true,true,false,active
+multiflora-honey,,,,,,,Size,500g,MULTI-500,500,shopify,100,deny,manual,459.00,600.00,true,true,false,
+multiflora-honey,,,,,,,Size,1 kg,MULTI-1KG,1000,shopify,100,deny,manual,819.00,1100.00,true,true,false,

@@ -1,0 +1,994 @@
+NectaBee Website Wireframe
+Single-Page Premium Story Website
+Goal:
+Build a premium, story-driven, authority-backed website for NectaBee that communicates:
+?Bee to Consumer purity 
+?Producer-managed trust 
+?Award-backed agricultural authority 
+?Premium gifting potential 
+?B2B supply credibility 
+
+1. OVERALL PAGE FLOW
+Header
+Hero
+Story Entry
+System Problem
+NectaBee Solution
+Authority Section
+Hive to Home Journey
+Apiary Proof Section
+Product Collection
+Why NectaBee
+Gifting Section
+B2B Supply Section
+Bee Ethics
+Traceability
+FAQ
+Contact
+Footer
+
+2. PAGE BEHAVIOR
+Layout type
+?Single-page scrolling website 
+?Sticky navbar 
+?Smooth section scroll 
+?Premium storytelling flow 
+Visual tone
+?Luxury wellness 
+?Premium but natural 
+?Calm, refined, cinematic 
+?Minimal clutter 
+?Strong imagery + short copy 
+
+3. GLOBAL DESIGN SYSTEM
+Colors
+?Background: #FBFAF7 
+?Gold: #C9A24C 
+?Deep Gold: #B98F34 
+?Text: #1B1B1B 
+?Muted text: #6B6B6B 
+?White: #FFFFFF 
+Typography
+?Heading: Playfair Display style 
+?Body: Inter / Poppins style 
+?Large elegant headlines 
+?Clean readable body 
+UI language
+?Rounded cards 
+?Soft shadows 
+?Premium spacing 
+?Large visual blocks 
+?Subtle hover animation only 
+
+4. DETAILED WIREFRAME SECTION BY SECTION
+
+SECTION 1 — STICKY HEADER
+Purpose
+Navigation + quick conversion
+Layout
+---------------------------------------------------------
+| Logo | Home | Story | Honey | Authority | Gifting | Contact | Shop | Bulk |
+---------------------------------------------------------
+Notes
+?Sticky on top 
+?Initially transparent / soft cream 
+?On scroll: blurred background 
+?Minimal and elegant 
+?CTA buttons on right: 
+oShop Now 
+oBulk Enquiry 
+
+SECTION 2 — HERO SECTION
+Purpose
+Immediate premium positioning + trust + curiosity
+Layout
+------------------------------------------------------------------
+| Left Content                                   | Right Visual   |
+|                                                |                |
+| Honey. Refined by Nature.                      | Hero bottle    |
+|                                                | premium honey  |
+| From the journey of a bee… to your home.      | glow image     |
+|                                                |                |
+| 2,000+ Active Bee Boxes | Producer-Managed     |                |
+|                                                |                |
+| Guided by award-winning leaders in agriculture |                |
+| and honey expertise                            |                |
+|                                                |                |
+| [Explore Honey] [Gifting & Bulk]               |                |
+------------------------------------------------------------------
+Notes
+?Large headline 
+?One premium bottle hero visual 
+?Background can have soft golden light / organic curve 
+?Add subtle trust strip below CTA 
+
+SECTION 3 — STORY ENTRY
+Purpose
+Create emotional hook through bee voice
+Layout
+-------------------------------------------------------------
+| Centered section                                           |
+|                                                            |
+| I am NectaBee.                                             |
+|                                                            |
+| I collect from nature.                                     |
+| I build with care.                                         |
+| I protect purity.                                          |
+|                                                            |
+| And NectaBee ensures I reach you                           |
+| just the way nature intended.                              |
+|                                                            |
+| [small bee visual / animated line / scroll cue]           |
+-------------------------------------------------------------
+Notes
+?Center aligned 
+?Large whitespace 
+?This is the storytelling anchor 
+?Could include bee mascot illustration/video later 
+
+SECTION 4 — WHY THE SYSTEM NEEDED CHANGE
+Purpose
+Explain real industry problem without sounding negative
+Layout
+-------------------------------------------------------------------
+| Left: Heading + copy                    | Right: visual diagram  |
+|                                         |                        |
+| Why the Honey System Needed Change      | fragmented chain       |
+|                                         | farmer ? aggregator    |
+| Pure honey doesn’t fail at the hive.    | ? trader ? brand       |
+| It fails in the system around it.       |                        |
+|                                         | or clean infographic   |
+| 3-4 short paragraphs / insight lines    |                        |
+-------------------------------------------------------------------
+Notes
+?Use infographic or simple visual flow 
+?Tone factual, not attacking market 
+?This section builds seriousness 
+
+SECTION 5 — NECTABEE SOLUTION
+Purpose
+Show how NectaBee solves the system problem
+Layout
+--------------------------------------------------------------
+| Center heading                                              |
+|                                                            |
+| So we built a different approach.                          |
+|                                                            |
+| [4 cards in row / 2x2 grid]                               |
+|                                                            |
+| [Managed Apiaries] [Controlled Migration]                  |
+| [Natural Forage]   [Direct Oversight]                      |
+|                                                            |
+| Not controlled by layers. Controlled at source.            |
+--------------------------------------------------------------
+Notes
+?4 premium icon cards 
+?Gold outline icons 
+?Calm, strong, modern 
+
+SECTION 6 — AUTHORITY SECTION
+Purpose
+Build trust through real people and legacy
+Layout
+---------------------------------------------------------------------
+| Heading: Where Farming Legacy Meets Honey Expertise                |
+|                                                                   |
+| Intro paragraph                                                   |
+|                                                                   |
+| [Top row – 2 large featured cards]                               |
+| [Padma Shri Hukamchand Patidar] [Om Prakash Patidar]             |
+|                                                                   |
+| [Bottom row – 4 smaller cards]                                   |
+| [Jagdish] [Inderraj] [Parmeshwar] [Smit]                         |
+---------------------------------------------------------------------
+Card structure
+[Photo / premium portrait placeholder]
+Name
+Role / authority line
+1–2 line description
+Notes
+?Top 2 legacy cards bigger 
+?Bottom 4 operational leaders smaller 
+?This section must feel premium, not political 
+?Use hierarchy carefully 
+
+SECTION 7 — HIVE TO HOME JOURNEY
+Purpose
+Show full traceable journey
+Layout
+------------------------------------------------------------------
+| Heading: From Hive to Your Home                                |
+|                                                                |
+| [horizontal step flow]                                         |
+|                                                                |
+| Bee Collects ? Hive Builds ? Extraction ? QC ? Sealing ? Home |
+|                                                                |
+| Short line below: Managed at every step                        |
+------------------------------------------------------------------
+Notes
+?Use icons + connecting line 
+?On mobile: stacked vertical 
+?This section should feel smooth and premium 
+
+SECTION 8 — APIARY PROOF SECTION
+Purpose
+Show real operational strength
+Layout
+---------------------------------------------------------------------
+| Large heading: From Our Apiaries                                  |
+|                                                                   |
+| [Large featured drone image]                                      |
+|                                                                   |
+| Not sourced. Managed.                                             |
+|                                                                   |
+| Short supporting paragraph                                        |
+|                                                                   |
+| [4 supporting images grid below]                                  |
+| drone shot | harvesting | camp-side ops | team stewardship        |
+---------------------------------------------------------------------
+Notes
+?Real images only 
+?Documentary style 
+?This is one of the strongest trust sections 
+
+SECTION 9 — PRODUCT COLLECTION
+Purpose
+Introduce variants clearly
+Layout
+----------------------------------------------------------------
+| Heading: Our Honey                                           |
+| Subline: Pure. Floral. Intentional.                         |
+|                                                              |
+| [4 product cards / slider]                                  |
+|                                                              |
+| [Tulsi Flora] [Acacia] [Vitex] [Mustard]                    |
+| image        image      image     image                     |
+| 1 line       1 line     1 line    1 line                    |
+| [View]       [View]     [View]    [View]                    |
+----------------------------------------------------------------
+Notes
+?Clean shelf-like display 
+?Mobile can be horizontal scroll 
+?Add premium bottle images 
+
+SECTION 10 — WHY NECTABEE
+Purpose
+Summarize differentiators simply
+Layout
+------------------------------------------------------------
+| Heading: Why NectaBee                                    |
+|                                                          |
+| [4 pillar cards]                                         |
+|                                                          |
+| Producer-Managed | Bee-First                             |
+| Traceable        | Premium Presentation                  |
+------------------------------------------------------------
+Notes
+?This should now be short because trust is already built 
+?Good place for icons 
+
+SECTION 11 — GIFTING SECTION
+Purpose
+Drive emotional and commercial gifting conversion
+Layout
+--------------------------------------------------------------------
+| Left Visual: luxury gift box image | Right Content               |
+|                                     |                            |
+| A gift that shows care, not sugar.  |                            |
+|                                     |                            |
+| Personal gifting                    |                            |
+| Corporate gifting                   |                            |
+| Festive hampers                     |                            |
+| Return gifts                        |                            |
+|                                     |                            |
+| [Request Catalogue] [Bulk Enquiry]  |                            |
+--------------------------------------------------------------------
+Notes
+?Premium gifting kit must be visible 
+?Emotional but not sugary 
+?Strong conversion block 
+
+SECTION 12 — B2B SUPPLY SECTION
+Purpose
+Speak to premium brands quietly but powerfully
+Layout
+--------------------------------------------------------------------
+| Heading: For Brands That Value Purity                            |
+|                                                                  |
+| Left copy + right simple visual / packaging / supply image       |
+|                                                                  |
+| Explain:                                                         |
+| - producer-managed supply                                        |
+| - reduced sourcing uncertainty                                   |
+| - traceable ecosystem                                            |
+| - premium brand support                                          |
+|                                                                  |
+| [Discuss Supply Partnership]                                     |
+--------------------------------------------------------------------
+Notes
+?B2B should feel serious and understated 
+?Do not make it feel like a wholesale page 
+
+SECTION 13 — BEE ETHICS
+Purpose
+Show values through structured format
+Layout
+-------------------------------------------------------------------
+| Heading: Bee Ethics & Stewardship                               |
+|                                                                 |
+| [Hexagon grid layout]                                           |
+|                                                                 |
+| Producer-Managed Apiaries                                       |
+| Bee-First Harvesting                                            |
+| Responsible Handling                                            |
+| Biodiverse Forage                                               |
+| Long-Term Colony Care                                           |
+| Hive-to-Jar Oversight                                           |
+-------------------------------------------------------------------
+Notes
+?Honeycomb layout 
+?Gold outline hexagons 
+?Very premium and structured 
+
+SECTION 14 — TRACEABILITY
+Purpose
+Close the trust loop
+Layout
+------------------------------------------------------------------
+| Heading: From Apiary to Jar                                    |
+|                                                                |
+| [clean visual flow / timeline]                                 |
+|                                                                |
+| Apiary Origin ? Harvest ? Process ? Test ? Pack ? Deliver      |
+|                                                                |
+| Every drop has a journey. And every journey is traceable.      |
+------------------------------------------------------------------
+Notes
+?More elegant than technical 
+?Could include QR placeholder later 
+
+SECTION 15 — FAQ
+Purpose
+Resolve hesitation
+Layout
+---------------------------------------------------------------
+| Heading: Frequently Asked Questions                         |
+|                                                             |
+| [Accordion list]                                            |
+| - What is flora honey?                                      |
+| - Does honey crystallize?                                   |
+| - How is NectaBee different?                                |
+| - Do you offer gifting?                                     |
+| - Do you supply to brands?                                  |
+---------------------------------------------------------------
+Notes
+?Accordion style 
+?Clean spacing 
+?No long answers 
+
+SECTION 16 — CONTACT
+Purpose
+Lead capture
+Layout
+-------------------------------------------------------------------
+| Left: Contact details                | Right: enquiry form       |
+|                                      |                           |
+| hello@nectabee.com                   | Name                      |
+| gifting@nectabee.com                 | Email                     |
+| export@nectabee.com                  | Phone                     |
+| WhatsApp / social                    | Requirement               |
+|                                      | Message                   |
+|                                      | [Send Enquiry]            |
+-------------------------------------------------------------------
+Notes
+?Can include gifting enquiry form merged here or earlier 
+?Elegant and simple 
+
+SECTION 17 — FOOTER
+Layout
+-------------------------------------------------------------------
+| Logo                                                            |
+| A producer-led honey brand, built on stewardship — not shortcuts|
+|                                                                 |
+| Quick Links | Honey | Gifting | Contact | Social | Legal        |
+-------------------------------------------------------------------
+Notes
+?Minimal 
+?Strong closing line 
+
+5. RESPONSIVE BEHAVIOR
+Desktop
+?Wide premium layouts 
+?Split-screen where useful 
+?Big imagery 
+Tablet
+?2-column becomes stacked where needed 
+?Authority cards can become 2x3 grid 
+Mobile
+?Hero stacked 
+?Product cards horizontal scroll 
+?Journey vertical 
+?FAQ accordion 
+?Compact nav menu 
+
+6. UX PRIORITY ORDER
+This is what user should feel:
+First 5 seconds
+“Premium honey brand”
+10 seconds
+“This is real and trustable”
+20 seconds
+“They control the source”
+30 seconds
+“They have real authority”
+45 seconds
+“I can buy / gift / enquire confidently”
+
+7. IMAGE PLAN BY SECTION
+Hero
+?Premium bottle hero 
+Story
+?subtle bee visual / animation 
+Problem
+?simple infographic, not photography heavy 
+Solution
+?icon cards 
+Authority
+?portraits / premium people cards 
+Journey
+?icons / timeline 
+Apiaries
+?real drone + operations images 
+Products
+?product renders / bottle photos 
+Gifting
+?gift kit image 
+B2B
+?packaging or supply shot 
+Bee Ethics
+?icons only 
+Traceability
+?flow graphic 
+
+8. CLAUDE / DEVELOPER NOTES
+Use this wireframe to understand:
+?section order 
+?content hierarchy 
+?visual weight 
+?conversion points 
+?where authority comes before products 
+Important:
+?Do not treat this as a normal ecommerce website 
+?It is a story-first premium trust website 
+?Products come after trust and authority 
+?Gifting and B2B are both conversion goals 
+?Bee voice is emotional entry, but rest of site is calm and premium 
+
+9. SIMPLE ASCII FULL FLOW
+[HEADER]
+
+[HERO]
+Headline + subline + authority + CTA + hero bottle
+
+[STORY]
+“I am NectaBee”
+
+[PROBLEM]
+Why the system needed change
+
+[SOLUTION]
+So we built a different approach
+
+[AUTHORITY]
+Legacy + leaders + expertise
+
+[JOURNEY]
+Hive to Home
+
+[APIARY PROOF]
+Real operations + real scale
+
+[PRODUCTS]
+Tulsi / Acacia / Vitex / Mustard
+
+[WHY NECTABEE]
+4 pillars
+
+[GIFTING]
+Care-based gifting
+
+[B2B]
+For brands that value purity
+
+[BEE ETHICS]
+Hexagon grid
+
+[TRACEABILITY]
+Apiary to Jar
+
+[FAQ]
+
+[CONTACT]
+
+[FOOTER]
+
+10. WHAT TO GIVE CLAUDE / DEVELOPER
+Give them these 3 things together:
+1.Master prompt 
+2.Final content 
+3.This wireframe 
+That will make output much more accurate.
+
+If you want, next I can give you a Claude-ready wireframe prompt too, so Claude understands this as layout instructions and not just text.
+Yes
+Perfect ??
+?? ??? ???? Claude-ready WIREFRAME PROMPT ?? ??? ??? — ?? ???? powerful ???
+?? ??? ???? ?? ??? Claude:
+?Layout ?????? 
+?Structure follow ????? 
+?Random design ???? ????? 
+?Developer-ready code ?????? 
+
+?? CLAUDE WIREFRAME PROMPT (COPY–PASTE)
+Act as a senior UI/UX designer and front-end architect.
+
+You are NOT just writing code.
+You are building a premium, story-driven website based on a strict wireframe.
+
+Follow the structure EXACTLY as described.
+Do NOT rearrange sections.
+Do NOT simplify structure.
+Do NOT remove sections.
+
+This is NOT a typical ecommerce website.
+This is a storytelling + authority + trust-based premium brand website.
+
+--------------------------------------------------
+
+BRAND:
+NectaBee
+
+POSITIONING:
+A premium honey brand built on a producer-managed ecosystem.
+
+CORE IDEA:
+From bee ? to consumer (direct trust system)
+
+--------------------------------------------------
+
+GLOBAL DESIGN RULES:
+
+- Minimal, premium, luxury wellness style
+- Cream background (#FBFAF7)
+- Gold accent (#C9A24C)
+- Black text (#1B1B1B)
+- Large whitespace
+- Rounded corners (18–24px)
+- Soft shadows
+- No clutter
+- No loud UI
+
+Typography:
+- Headings: elegant serif (Playfair style)
+- Body: modern sans-serif (Inter / Poppins)
+
+--------------------------------------------------
+
+PAGE TYPE:
+Single-page scrolling website
+
+--------------------------------------------------
+
+SECTION STRUCTURE (FOLLOW STRICTLY IN THIS ORDER)
+
+--------------------------------------------------
+
+1. HEADER (Sticky)
+
+Layout:
+Logo (left)
+Menu (center/right):
+Home | Story | Honey | Authority | Gifting | Contact
+
+CTA buttons:
+Shop Now
+Bulk Enquiry
+
+Behavior:
+- Transparent initially
+- On scroll ? blurred background
+
+--------------------------------------------------
+
+2. HERO SECTION
+
+Layout:
+Two-column
+
+LEFT:
+- Headline (large)
+- Subline
+- Authority line
+- Small supporting authority line
+- CTA buttons
+
+RIGHT:
+- Hero bottle image
+
+Content:
+“Honey. Refined by Nature.”
+“From the journey of a bee… to your home.”
+“2,000+ Active Bee Boxes | Producer-Managed Apiaries”
+
+Buttons:
+Explore Honey
+Gifting & Bulk
+
+--------------------------------------------------
+
+3. STORY SECTION
+
+Centered layout
+
+Content:
+“I am NectaBee.”
+
+Followed by 4–5 short poetic lines.
+
+Add:
+- subtle bee visual or animated element
+- large spacing
+
+--------------------------------------------------
+
+4. PROBLEM SECTION
+
+Two-column layout
+
+LEFT:
+Heading + short paragraphs
+
+RIGHT:
+Simple infographic or visual
+
+Heading:
+“Why the Honey System Needed Change”
+
+Tone:
+Calm, factual, not aggressive
+
+--------------------------------------------------
+
+5. SOLUTION SECTION
+
+Centered layout
+
+Heading:
+“So we built a different approach.”
+
+Below:
+4 cards (grid)
+
+Each card:
+- icon
+- short title
+- 1 line text
+
+--------------------------------------------------
+
+6. AUTHORITY SECTION
+
+IMPORTANT SECTION
+
+Heading:
+“Where Farming Legacy Meets Honey Expertise”
+
+Layout:
+Top row: 2 large cards (legacy leaders)
+Bottom row: 4 smaller cards (team)
+
+Each card:
+- image placeholder
+- name
+- role
+- short description
+
+Visual hierarchy MUST be clear
+
+--------------------------------------------------
+
+7. JOURNEY SECTION
+
+Horizontal step flow
+
+Heading:
+“From Hive to Your Home”
+
+Steps:
+6 steps with icons
+
+Desktop:
+horizontal
+Mobile:
+vertical
+
+--------------------------------------------------
+
+8. APIARY SECTION
+
+Full-width visual section
+
+Large image (drone shot)
+
+Overlay text:
+“From Our Apiaries”
+“Not sourced. Managed.”
+
+Below:
+small supporting text
+
+--------------------------------------------------
+
+9. PRODUCT SECTION
+
+Grid or horizontal scroll
+
+4 product cards:
+Tulsi
+Acacia
+Vitex
+Mustard
+
+Each:
+image
+name
+1-line description
+CTA
+
+--------------------------------------------------
+
+10. WHY NECTABEE
+
+4 icon cards
+
+Short and clean
+
+--------------------------------------------------
+
+11. GIFTING SECTION
+
+Split layout
+
+Left:
+image (gift box)
+
+Right:
+content + CTA
+
+Buttons:
+Request Catalogue
+Bulk Enquiry
+
+--------------------------------------------------
+
+12. B2B SECTION
+
+Two-column
+
+Explain:
+supply for brands
+
+Tone:
+premium, understated
+
+--------------------------------------------------
+
+13. BEE ETHICS
+
+Hexagon grid layout
+
+6 hex items
+
+Icons + text
+
+--------------------------------------------------
+
+14. TRACEABILITY
+
+Clean flow line
+
+Apiary ? Jar
+
+Minimal design
+
+--------------------------------------------------
+
+15. FAQ
+
+Accordion layout
+
+--------------------------------------------------
+
+16. CONTACT
+
+Split layout
+
+Left:
+contact info
+
+Right:
+form
+
+--------------------------------------------------
+
+17. FOOTER
+
+Minimal
+
+Logo + tagline + links
+
+--------------------------------------------------
+
+INTERACTIONS:
+
+- Smooth scroll
+- Fade-in animations
+- Hover lift on cards
+- No heavy animation libraries
+
+--------------------------------------------------
+
+IMPORTANT RULES:
+
+- Do NOT add extra sections
+- Do NOT change section order
+- Do NOT over-design
+- Do NOT use bright colors
+- Do NOT use stock-style clutter
+
+--------------------------------------------------
+
+OUTPUT REQUIRED:
+
+- Next.js App Router structure
+- Components separated cleanly
+- Tailwind styling
+- Fully responsive
+- Ready-to-run code
+
+--------------------------------------------------
+
+?? HOW TO USE THIS (IMPORTANT)
+?? Claude ?? 2 ?????? ?? ??? ???:
+1.?? Wireframe Prompt (above) 
+2.Previous Content (?? ????? ???? ????) 
+?? Claude ?????:
+?layout ?????? 
+?content map ????? 
+?components ?????? 
+
+?? PRO TIP (VERY IMPORTANT)
+Claude ?? ???? ?? ?? ?????:
+“Build website”
+????? ??? ?????:
+??
+“First understand this wireframe, then generate the code.”
+
+
+
+
+
+
+
+
+Act as a senior UI/UX designer, brand strategist, and front-end engineer.
+
+Build a premium, modern, export-ready website for a honey brand called “NectaBee”.
+
+Tech Requirements:
+- Framework: Next.js (App Router)
+- Styling: Tailwind CSS
+- No heavy dependencies
+- Clean, fast, responsive design
+- Mobile-first approach
+
+Brand Context:
+NectaBee is a premium honey brand built on a producer-managed ecosystem.
+It solves three key problems:
+1. Consumers get pure, traceable honey (Bee ? Consumer)
+2. Premium brands get reliable, non-adulterated honey supply (B2B)
+3. Gifting becomes meaningful (healthy alternative to sweets)
+
+Key Differentiator:
+NectaBee manages the honey ecosystem directly:
+- 2,000+ active bee boxes
+- Controlled apiaries
+- Migration-based beekeeping system
+- Full traceability from hive to jar
+
+Authority Layer:
+The brand is backed by:
+- Padma Shri awardee in organic farming
+- National awardee in modern agriculture
+- 20+ years honey expert (trained 10,000+ farmers)
+- Agri-tech innovators and business strategists
+
+Design Direction:
+- Premium, minimal, luxury wellness
+- Colors:
+  - Cream: #FBFAF7
+  - Gold: #C9A24C
+  - Black: #1B1B1B
+- Typography:
+  - Headings: Playfair Display style
+  - Body: Inter or Poppins
+- Lots of whitespace
+- Rounded corners (18–24px)
+- Soft shadows
+- No clutter
+- No loud visuals
+
+Website Structure (Single Page with Sections):
+
+1. Hero
+2. Story (Bee perspective – “I am NectaBee”)
+3. Why the System Needed Change
+4. NectaBee Solution
+5. Authority Section (team + legacy)
+6. Hive to Home Journey (step flow)
+7. Apiary Section (real visuals)
+8. Product Section (variants)
+9. Why NectaBee (4 pillars)
+10. Gifting Section
+11. B2B Supply Section
+12. Bee Ethics (hex grid)
+13. Traceability
+14. FAQ
+15. Contact
+16. Footer
+
+UI Components:
+- Sticky navbar with blur effect
+- Section-based smooth scrolling
+- Card-based layouts
+- Hexagon grid for Bee Ethics
+- Horizontal scroll for product section (mobile)
+- Clean forms (Gifting + Contact)
+- CTA buttons:
+  - Primary: gold gradient
+  - Secondary: outlined
+
+Animations:
+- Subtle fade-in on scroll
+- Hover lift on cards/buttons
+- No heavy animation libraries
+
+Image Placement:
+Use placeholder images with proper file naming:
+- /assets/hero.jpg
+- /assets/apiary.jpg
+- /assets/products.jpg
+- /assets/gifting.jpg
+
+SEO:
+- Add meta tags
+- OpenGraph
+- JSON-LD (Organization + Product)
+
+Important Rules:
+- Do NOT change brand tone
+- Do NOT add exaggerated claims
+- Do NOT add Ayurvedic/medical promises
+- Keep language premium, calm, global
+
+Output:
+- Full Next.js code (App Router)
+- Components structured cleanly
+- Tailwind classes properly used
+- Ready to run project
+
+
+
+
+
+
